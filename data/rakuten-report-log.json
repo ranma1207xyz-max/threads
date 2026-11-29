@@ -432,5 +432,12 @@
     "clicks": 11,
     "salesCount": 1,
     "capturedAt": "2026-11-28T21:54:50.556Z"
+  },
+  {
+    "salesAmountYen": 2899,
+    "rewardYen": 579,
+    "clicks": 11,
+    "salesCount": 1,
+    "capturedAt": "2026-11-29T21:57:20.285Z"
   }
 ]
