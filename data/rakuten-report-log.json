@@ -495,5 +495,12 @@
     "clicks": 0,
     "salesCount": 0,
     "capturedAt": "2026-12-09T01:00:37.651Z"
+  },
+  {
+    "salesAmountYen": 0,
+    "rewardYen": 0,
+    "clicks": 0,
+    "salesCount": 0,
+    "capturedAt": "2026-12-10T05:18:27.254Z"
   }
 ]
